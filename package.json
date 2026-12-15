@@ -1,0 +1,45 @@
+{
+  "name": "hall40-ielts-simulator",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.ts",
+    "dev:web": "vite",
+    "server": "node --env-file-if-exists=.env server/index.ts",
+    "build": "tsc --noEmit && vite build",
+    "build:vercel": "npm run build && node scripts/build-vercel.mjs",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "import": "node --env-file-if-exists=.env scripts/import-pdf.ts",
+    "explain": "node --env-file-if-exists=.env scripts/explain.ts",
+    "attach-audio": "node scripts/attach-audio.ts",
+    "validate:content": "node scripts/validate-content.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.21.0",
+    "@fontsource-variable/source-serif-4": "^5.3.2",
+    "@fontsource/atkinson-hyperlegible": "^5.3.1",
+    "idb": "^8.0.4",
+    "lucide-react": "^1.91.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router": "^8.5.4",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@testing-library/react": "^16.3.3",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "jsdom": "^31.3.0",
+    "pdfjs-dist": "^6.5.438",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.3",
+    "vitest": "^5.1.2"
+  }
+}

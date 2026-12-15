@@ -1,0 +1,33 @@
+{
+  "section": "reading",
+  "durationMinutes": 60,
+  "totalQuestions": 1,
+  "parts": [
+    {
+      "title": "Passage 1",
+      "heading": "A small museum",
+      "passage": "The museum opened in 1950 and has grown steadily since then.",
+      "groups": [
+        {
+          "type": "gap",
+          "instruction": "Write ONE WORD ONLY.",
+          "layout": "sentences",
+          "wordLimit": 1,
+          "allowNumber": true,
+          "template": "The museum opened in [[1]].",
+          "questions": [
+            {
+              "number": 1,
+              "answers": ["1950"],
+              "evidence": "The museum opened in 1950",
+              "explanation": {
+                "en": "The date is stated in the first sentence.",
+                "fr": "La date est donnée dans la première phrase."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

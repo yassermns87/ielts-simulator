@@ -1,0 +1,8 @@
+{
+  "id": "sample",
+  "title": "Sample Test (fictional content)",
+  "source": "Demo data written for the app, not from a real test",
+  "review": {
+    "reading": { "status": "reviewed", "reviewedAt": "2026-12-14" }
+  }
+}
