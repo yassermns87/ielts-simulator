@@ -5,5 +5,5 @@ dist
 .env.*
 !.env.example
 sources
-content/tests/*
-!content/tests/sample
+# Listening recordings listed in content/tests/<id>/audio-remote.json are played from their original address.
+content/tests/*/audio/*.mp3
